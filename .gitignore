@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+.env/
+
+# Poetry
+poetry.lock
+
+# Secrets
+.env
+*.env
+
+# OS
+.DS_Store
+
+# Misc
+tests/
