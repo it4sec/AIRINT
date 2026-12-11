@@ -3,7 +3,7 @@
 **Artificial Intelligence Output Analysis & Attribution**
 
 ![Status](https://img.shields.io/badge/Status-Early_Development-blue)
-![Mode](https://img.shields.io/badge/Mode-Private-red)
+![Mode](https://img.shields.io/badge/Mode-Public-green)
 ![Scope](https://img.shields.io/badge/Scope-AI_Intelligence-purple)
 
 ## Overview
