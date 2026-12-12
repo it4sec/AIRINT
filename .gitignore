@@ -17,4 +17,7 @@ poetry.lock
 .DS_Store
 
 # Misc
-tests/
+tests/*
+logs/*
+pdfs/*
+config.py

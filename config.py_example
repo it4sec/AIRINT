@@ -1,0 +1,49 @@
+"""Configuration for processor.py. Relative paths are based on this directory."""
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+# Analyzer command. A bare executable name is resolved using PATH.
+PYTHON_EXECUTABLE = "python3"
+ANALYZER_PATH = BASE_DIR / "pdf_analyzer.py"
+ANALYZER_ARGS = ()  # Optional arguments passed before the PDF filename.
+ANALYZER_WORKING_DIRECTORY = None  # None means the input PDF's folder.
+ANALYZER_TIMEOUT = None  # Seconds; None preserves unlimited execution time.
+ANALYZER_OUTPUT_ENCODING = "utf-8"
+ANALYZER_OUTPUT_ERRORS = "replace"
+
+# Logging. Relative paths are resolved against BASE_DIR.
+LOG_FILE = BASE_DIR / "logs" / "processor.log"
+LOG_LEVEL = "INFO"
+LOG_FILE_MODE = "a"
+LOG_ENCODING = "utf-8"
+LOG_FORMAT = "%(asctime)s %(levelname)s %(message)s"
+
+# Input and report formats.
+PDF_EXTENSION = ".pdf"
+JSON_EXTENSION = ".json"
+JSON_ENCODING = "utf-8-sig"
+PRODUCER_KEY_PATH = ("document_info", "text_fields", "Producer", "text")
+PRODUCER_CASE_SENSITIVE = False
+
+# Ordered wildcard patterns: first match wins. Case sensitivity is configured above.
+# Examples only: edit the patterns and destination folders for your collection.
+KNOWN_PRODUCERS = {
+    "*Adobe*": BASE_DIR / "pdfs" / "adobe",
+    "*Microsoft*": BASE_DIR / "pdfs" / "microsoft",
+    "*LibreOffice*": BASE_DIR / "pdfs" / "libreoffice",
+    "*Ghostscript*": BASE_DIR / "pdfs" / "ghostscript",
+    "*iText*": BASE_DIR / "pdfs" / "itext",
+    "*Skia/PDF*": BASE_DIR / "pdfs" / "skia",
+    "*Quartz PDFContext*": BASE_DIR / "pdfs" / "quartz",
+    "*ReportLab*": BASE_DIR / "pdfs" / "reportlab",
+}
+
+# Destination for JSON reports of matched PDFs only.
+JSON_FOLDER = BASE_DIR / "json"
+
+# Accepted output filename suffixes (before .json).
+# Both enabled: automatic compatibility with legacy and metadata-default analyzers.
+# Set to ("",) for filename.json only or ("_metadata",) for filename_metadata.json only.
+# Selecting the actual format avoids false collision warnings in mixed-name collections.
+REPORT_SUFFIXES = ("", "_metadata")

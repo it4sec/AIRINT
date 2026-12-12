@@ -1,0 +1,671 @@
+{
+  "schema_version": "4.0",
+  "scan_mode": "metadata",
+  "header_reference": "pdf_file_format_v2.h revision 2",
+  "analysis_status": "extracted",
+  "metadata_scope": "Effective document Info, catalog metadata stream and file properties; detailed and historical object data omitted.",
+  "file": {
+    "file_length": 4304,
+    "hashes": {
+      "length": 4304,
+      "sha256": "4d399b9096ebd2db0efc2f62d6da2e5e873c9309950b77320c706260ff42b83e",
+      "crc32": "da1b556a",
+      "prefix_hex": "255044462d312e340a25938c8b9e205265706f72744c61622047656e65726174"
+    },
+    "header": {
+      "source": {
+        "offset": 0,
+        "length": 8,
+        "buffer_id": "file"
+      },
+      "magic_hex": "255044462d",
+      "major_ascii": 49,
+      "dot": 46,
+      "minor_ascii": 52,
+      "header_major": 1,
+      "header_minor": 4,
+      "version": "1.4",
+      "raw_hex": "255044462d312e34",
+      "eol": {
+        "offset": 8,
+        "length": 1,
+        "buffer_id": "file"
+      }
+    },
+    "binary_comment": {
+      "source": {
+        "offset": 9,
+        "length": 51,
+        "buffer_id": "file"
+      },
+      "raw_hex": "25938c8b9e205265706f72744c61622047656e6572617465642050444620646f63756d656e7420286f70656e736f7572636529",
+      "digest": {
+        "length": 51,
+        "sha256": "5131eda74c49421414558b5fbc274532d35a6d0edabc6fa51daa45965eaea812",
+        "crc32": "3e4f332f",
+        "prefix_hex": "25938c8b9e205265706f72744c61622047656e6572617465642050444620646f"
+      },
+      "high_octet_count": 4,
+      "initial_high_octet_count": 4,
+      "marker_valid": true
+    },
+    "preamble": null,
+    "effective_version": "1.4",
+    "effective_major": 1,
+    "effective_minor": 4,
+    "header_major": 1,
+    "header_minor": 4,
+    "reader_offset_base": null,
+    "xref_recovered": false,
+    "trailing_data": null,
+    "revision_count": 1,
+    "object_count": 8,
+    "compressed_object_count": 0,
+    "encrypted": false,
+    "name": "GPT_Premium_Instant.pdf",
+    "name_display": "GPT_Premium_Instant.pdf",
+    "name_filesystem_bytes_hex": "4750545f5072656d69756d5f496e7374616e742e706466"
+  },
+  "document_info": {
+    "status": "resolved",
+    "reference": {
+      "kind": "indirect_ref",
+      "object_number": 6,
+      "generation": 0,
+      "source": {
+        "offset": 4254,
+        "length": 5,
+        "buffer_id": "file"
+      },
+      "raw_hex": "3620302052"
+    },
+    "object": {
+      "id": {
+        "object_number": 6,
+        "generation": 0
+      },
+      "physical_offset": 592,
+      "container_offset": null,
+      "member_index": null
+    },
+    "dictionary": {
+      "kind": "dictionary",
+      "entries": [
+        {
+          "raw_name": {
+            "offset": 603,
+            "length": 7,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f417574686f72",
+          "decoded_name": "Author",
+          "decoded_name_hex": "417574686f72",
+          "decoded_name_display": "Author",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 9,
+              "hex": "616e6f6e796d6f7573"
+            },
+            "source": {
+              "offset": 611,
+              "length": 11,
+              "buffer_id": "file"
+            },
+            "byte_display": "anonymous",
+            "raw_hex": "28616e6f6e796d6f757329"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 623,
+            "length": 13,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f4372656174696f6e44617465",
+          "decoded_name": "CreationDate",
+          "decoded_name_hex": "4372656174696f6e44617465",
+          "decoded_name_display": "CreationDate",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 23,
+              "hex": "443a32303236313231313230333832362b303027303027"
+            },
+            "source": {
+              "offset": 637,
+              "length": 25,
+              "buffer_id": "file"
+            },
+            "byte_display": "D:20261211203826+00'00'",
+            "raw_hex": "28443a32303236313231313230333832362b30302730302729"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 663,
+            "length": 8,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f43726561746f72",
+          "decoded_name": "Creator",
+          "decoded_name_hex": "43726561746f72",
+          "decoded_name_display": "Creator",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 9,
+              "hex": "616e6f6e796d6f7573"
+            },
+            "source": {
+              "offset": 672,
+              "length": 11,
+              "buffer_id": "file"
+            },
+            "byte_display": "anonymous",
+            "raw_hex": "28616e6f6e796d6f757329"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 684,
+            "length": 9,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f4b6579776f726473",
+          "decoded_name": "Keywords",
+          "decoded_name_hex": "4b6579776f726473",
+          "decoded_name_display": "Keywords",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 0,
+              "hex": ""
+            },
+            "source": {
+              "offset": 694,
+              "length": 2,
+              "buffer_id": "file"
+            },
+            "byte_display": "",
+            "raw_hex": "2829"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 697,
+            "length": 8,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f4d6f6444617465",
+          "decoded_name": "ModDate",
+          "decoded_name_hex": "4d6f6444617465",
+          "decoded_name_display": "ModDate",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 23,
+              "hex": "443a32303236313231313230333832362b303027303027"
+            },
+            "source": {
+              "offset": 706,
+              "length": 25,
+              "buffer_id": "file"
+            },
+            "byte_display": "D:20261211203826+00'00'",
+            "raw_hex": "28443a32303236313231313230333832362b30302730302729"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 732,
+            "length": 9,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f50726f6475636572",
+          "decoded_name": "Producer",
+          "decoded_name_hex": "50726f6475636572",
+          "decoded_name_display": "Producer",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 36,
+              "hex": "5265706f72744c616220504446204c696272617279202d20286f70656e736f7572636529"
+            },
+            "source": {
+              "offset": 742,
+              "length": 40,
+              "buffer_id": "file"
+            },
+            "byte_display": "ReportLab PDF Library - (opensource)",
+            "raw_hex": "285265706f72744c616220504446204c696272617279202d205c286f70656e736f757263655c2929"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 786,
+            "length": 8,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f5375626a656374",
+          "decoded_name": "Subject",
+          "decoded_name_hex": "5375626a656374",
+          "decoded_name_display": "Subject",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 11,
+              "hex": "756e737065636966696564"
+            },
+            "source": {
+              "offset": 795,
+              "length": 13,
+              "buffer_id": "file"
+            },
+            "byte_display": "unspecified",
+            "raw_hex": "28756e73706563696669656429"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 809,
+            "length": 6,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f5469746c65",
+          "decoded_name": "Title",
+          "decoded_name_hex": "5469746c65",
+          "decoded_name_display": "Title",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 8,
+              "hex": "756e7469746c6564"
+            },
+            "source": {
+              "offset": 816,
+              "length": 10,
+              "buffer_id": "file"
+            },
+            "byte_display": "untitled",
+            "raw_hex": "28756e7469746c656429"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 827,
+            "length": 8,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f54726170706564",
+          "decoded_name": "Trapped",
+          "decoded_name_hex": "54726170706564",
+          "decoded_name_display": "Trapped",
+          "value": {
+            "kind": "name",
+            "value": "False",
+            "display": "False",
+            "decoded_bytes": {
+              "length": 5,
+              "hex": "46616c7365"
+            },
+            "source": {
+              "offset": 836,
+              "length": 6,
+              "buffer_id": "file"
+            },
+            "raw_hex": "2f46616c7365"
+          }
+        }
+      ],
+      "source": {
+        "offset": 600,
+        "length": 245,
+        "buffer_id": "file"
+      }
+    },
+    "text_fields": {
+      "Title": {
+        "status": "decoded",
+        "encoding": "PDFDocEncoding",
+        "text": "untitled",
+        "display": "untitled"
+      },
+      "Author": {
+        "status": "decoded",
+        "encoding": "PDFDocEncoding",
+        "text": "anonymous",
+        "display": "anonymous"
+      },
+      "Subject": {
+        "status": "decoded",
+        "encoding": "PDFDocEncoding",
+        "text": "unspecified",
+        "display": "unspecified"
+      },
+      "Keywords": {
+        "status": "decoded",
+        "encoding": "PDFDocEncoding",
+        "text": "",
+        "display": ""
+      },
+      "Creator": {
+        "status": "decoded",
+        "encoding": "PDFDocEncoding",
+        "text": "anonymous",
+        "display": "anonymous"
+      },
+      "Producer": {
+        "status": "decoded",
+        "encoding": "PDFDocEncoding",
+        "text": "ReportLab PDF Library - (opensource)",
+        "display": "ReportLab PDF Library - (opensource)"
+      }
+    },
+    "date_fields": {
+      "CreationDate": {
+        "status": "parsed",
+        "text": "D:20261211203826+00'00'",
+        "components": {
+          "year": 2026,
+          "month": 12,
+          "day": 11,
+          "hour": 20,
+          "minute": 38,
+          "second": 26
+        },
+        "timezone": "+00'00'"
+      },
+      "ModDate": {
+        "status": "parsed",
+        "text": "D:20261211203826+00'00'",
+        "components": {
+          "year": 2026,
+          "month": 12,
+          "day": 11,
+          "hour": 20,
+          "minute": 38,
+          "second": 26
+        },
+        "timezone": "+00'00'"
+      }
+    },
+    "parameter_status": {
+      "Title": "present",
+      "Author": "present",
+      "Subject": "present",
+      "Keywords": "present",
+      "Creator": "present",
+      "Producer": "present",
+      "CreationDate": "present",
+      "ModDate": "present",
+      "Trapped": "present"
+    },
+    "resolved_parameters": {}
+  },
+  "catalog": {
+    "status": "resolved",
+    "reference": {
+      "kind": "indirect_ref",
+      "object_number": 5,
+      "generation": 0,
+      "source": {
+        "offset": 4266,
+        "length": 5,
+        "buffer_id": "file"
+      },
+      "raw_hex": "3520302052"
+    },
+    "object": {
+      "id": {
+        "object_number": 5,
+        "generation": 0
+      },
+      "physical_offset": 524,
+      "container_offset": null,
+      "member_index": null
+    },
+    "parameters": {
+      "Type": {
+        "kind": "name",
+        "value": "Catalog",
+        "display": "Catalog",
+        "decoded_bytes": {
+          "length": 7,
+          "hex": "436174616c6f67"
+        },
+        "source": {
+          "offset": 573,
+          "length": 8,
+          "buffer_id": "file"
+        },
+        "raw_hex": "2f436174616c6f67"
+      },
+      "Version": null,
+      "Extensions": null,
+      "Lang": null,
+      "Pages": {
+        "kind": "indirect_ref",
+        "object_number": 7,
+        "generation": 0,
+        "source": {
+          "offset": 561,
+          "length": 5,
+          "buffer_id": "file"
+        },
+        "raw_hex": "3720302052"
+      },
+      "Metadata": null,
+      "PageLayout": null,
+      "PageMode": {
+        "kind": "name",
+        "value": "UseNone",
+        "display": "UseNone",
+        "decoded_bytes": {
+          "length": 7,
+          "hex": "5573654e6f6e65"
+        },
+        "source": {
+          "offset": 545,
+          "length": 8,
+          "buffer_id": "file"
+        },
+        "raw_hex": "2f5573654e6f6e65"
+      },
+      "MarkInfo": null,
+      "NeedsRendering": null
+    },
+    "language": null
+  },
+  "pages": {
+    "root_reference": {
+      "kind": "indirect_ref",
+      "object_number": 7,
+      "generation": 0,
+      "source": {
+        "offset": 561,
+        "length": 5,
+        "buffer_id": "file"
+      },
+      "raw_hex": "3720302052"
+    },
+    "root_object": {
+      "id": {
+        "object_number": 7,
+        "generation": 0
+      },
+      "physical_offset": 853,
+      "container_offset": null,
+      "member_index": null
+    },
+    "root_status": "resolved",
+    "declared_count_value": {
+      "kind": "integer",
+      "value": 1,
+      "fits_int64": true,
+      "source": {
+        "offset": 871,
+        "length": 1,
+        "buffer_id": "file"
+      },
+      "raw_hex": "31"
+    },
+    "declared_count": 1,
+    "count_status": "direct",
+    "parsed_page_object_count": 1,
+    "count_policy": "Declared root Count and number of parsed active page dictionary views; not a validated reachable page count."
+  },
+  "xmp": {
+    "status": "absent",
+    "reference": null,
+    "object": null,
+    "dictionary": null,
+    "stream": null,
+    "encoding": null,
+    "xml_text": null
+  },
+  "document_id": {
+    "kind": "array",
+    "items": [
+      {
+        "kind": "hex_string",
+        "decoded_bytes": {
+          "length": 16,
+          "hex": "dd32b50999fc4cc0cf9a74853e8b17fb"
+        },
+        "source": {
+          "offset": 4119,
+          "length": 34,
+          "buffer_id": "file"
+        },
+        "byte_display": "\u00dd2\u00b5\\u0009\\u0099\u00fcL\u00c0\u00cf\\u009at\\u0085>\\u008b\\u0017\u00fb",
+        "raw_hex": "3c64643332623530393939666334636330636639613734383533653862313766623e"
+      },
+      {
+        "kind": "hex_string",
+        "decoded_bytes": {
+          "length": 16,
+          "hex": "dd32b50999fc4cc0cf9a74853e8b17fb"
+        },
+        "source": {
+          "offset": 4153,
+          "length": 34,
+          "buffer_id": "file"
+        },
+        "byte_display": "\u00dd2\u00b5\\u0009\\u0099\u00fcL\u00c0\u00cf\\u009at\\u0085>\\u008b\\u0017\u00fb",
+        "raw_hex": "3c64643332623530393939666334636330636639613734383533653862313766623e"
+      }
+    ],
+    "source": {
+      "offset": 4118,
+      "length": 70,
+      "buffer_id": "file"
+    }
+  },
+  "encryption_reference": null,
+  "revision_count": 1,
+  "revision_summary": [
+    {
+      "revision_id": 0,
+      "kind": "classic",
+      "xref_offset": 3913,
+      "physical_revision": {
+        "offset": 0,
+        "length": 4304,
+        "buffer_id": "file"
+      },
+      "tail": {
+        "startxref_keyword": {
+          "offset": 4283,
+          "length": 9,
+          "buffer_id": "file"
+        },
+        "offset_token": {
+          "offset": 4293,
+          "length": 4,
+          "buffer_id": "file"
+        },
+        "xref_offset": 3913,
+        "resolved_xref_offset": 3913,
+        "eof_marker": {
+          "offset": 4298,
+          "length": 5,
+          "buffer_id": "file"
+        },
+        "eof_raw_hex": "2525454f46",
+        "final_eol": {
+          "offset": 4303,
+          "length": 1,
+          "buffer_id": "file"
+        },
+        "end": 4304
+      }
+    }
+  ],
+  "security_summary": {
+    "active_indicator_count": 0,
+    "historical_indicator_count": 0,
+    "signature_dictionary_count": 0,
+    "embedded_file_dictionary_count": 0
+  },
+  "decoded_buffers": [
+    {
+      "buffer_id": "stream:912:filter:0",
+      "kind": "filter_output",
+      "source": {
+        "offset": 986,
+        "length": 2910,
+        "buffer_id": "file"
+      },
+      "length": 2326,
+      "sha256": "94dcdd1773aeb0fad83b53c2d767672166c0c7e63246e7cfd304d132940a6d7d",
+      "crc32": "4ff64bca",
+      "prefix_hex": "789cad59db72e3b8117dd757e031d972b0c49dccdbacc79bb832bb99d89a873c"
+    },
+    {
+      "buffer_id": "stream:912:filter:1",
+      "kind": "filter_output",
+      "source": {
+        "offset": 0,
+        "length": 2326,
+        "buffer_id": "stream:912:filter:0"
+      },
+      "length": 7826,
+      "sha256": "273181952d442e037c7dd6a567a7b4f6d039bbdea0ef3e21083bb3a7f59a8f92",
+      "crc32": "af5c15d2",
+      "prefix_hex": "312030203020312030203020636d20204254202f46312031322054662031342e"
+    }
+  ],
+  "diagnostics": [],
+  "resource_limits": {
+    "file_bytes": 268435456,
+    "decoded_bytes_per_stage": 67108864,
+    "total_decoded_bytes": 268435456,
+    "xref_entries": 200000,
+    "value_nodes": 500000,
+    "nesting_depth": 64,
+    "revisions": 256,
+    "filters": 16,
+    "diagnostics": 10000
+  },
+  "json_policy": {
+    "encoding": "UTF-8, ASCII-escaped JSON",
+    "nonfinite_numbers": "null; lexical numeric source retained",
+    "control_characters": "escaped by JSON encoder; display fields escape controls and format characters",
+    "unpaired_surrogates": "escaped as literal text; original filesystem bytes retained",
+    "binary_data": "hex or base64",
+    "duplicate_pdf_keys": "ordered entries retained; last occurrence used for projections"
+  },
+  "limitations": [
+    "No password/decryption, CMS trust validation or extension MAC verification. AES envelope extraction is limited to attributable active streams; encrypted strings are not attributed.",
+    "Image codec envelopes only (JPEG prefix segments, JP2 top-level boxes); no image rendering, CCITT/JBIG2/JPX/DCT/Brotli decoding. No full DEFLATE tree/block walk.",
+    "Primary/shared hint arrays and outline generic hint header supported; other optional hint table formats, embedded font/CMap/ICC/XML/function bitstream interpretation, and external payload parsing are not implemented.",
+    "No repaired xref or heuristic orphan-object carving; unclassified gaps are reported. A validated target does not prove a tail candidate was outside an opaque stream.",
+    "Typed views are best-effort active-document projections; all parsed historical dictionaries remain raw typed trees. No exhaustive DOM/schema, content operator arity, reachability or profile validation.",
+    "Filtered inline images and unresolved color-space inline images stop content parsing; page content arrays are analyzed per stream, not as a combined stream.",
+    "Physical objects are cached by offset; changed indirect Length or filter parameters are rejected rather than silently reusing incompatible data. Historical filters with indirect parameters may remain undecoded.",
+    "Schema-designated text fields use PDFDocEncoding or strict BOM decoding; all other strings remain lexical bytes. No encrypted strings are interpreted as plaintext. Raw dictionary values retain source spans and duplicate entries; projection uses last occurrence.",
+    "Decoded payload bytes omitted by default; --include-streams stores base64. Limits are local policy, not PDF specification maxima.",
+    "Metadata mode is a report projection of the full parser, not a faster scan. XML is decoded as text only; no XML validation or XMP property normalization. XMP text is limited to MAX_TOKEN bytes; other encodings and encrypted data can be unavailable. Use full or compact for detailed security analysis and historical metadata."
+  ]
+}

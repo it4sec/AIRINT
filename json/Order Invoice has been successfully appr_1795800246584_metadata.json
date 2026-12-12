@@ -1,0 +1,552 @@
+{
+  "schema_version": "4.0",
+  "scan_mode": "metadata",
+  "header_reference": "pdf_file_format_v2.h revision 2",
+  "analysis_status": "extracted",
+  "metadata_scope": "Effective document Info, catalog metadata stream and file properties; detailed and historical object data omitted.",
+  "file": {
+    "file_length": 43087,
+    "hashes": {
+      "length": 43087,
+      "sha256": "c1a1ec20c8eb80c9871864384abbfdd986714e7e5d1e282a211b21dbec7c0f13",
+      "crc32": "6bcc9922",
+      "prefix_hex": "255044462d312e340a312030206f626a0a3c3c0a2f5469746c652028feff0049"
+    },
+    "header": {
+      "source": {
+        "offset": 0,
+        "length": 8,
+        "buffer_id": "file"
+      },
+      "magic_hex": "255044462d",
+      "major_ascii": 49,
+      "dot": 46,
+      "minor_ascii": 52,
+      "header_major": 1,
+      "header_minor": 4,
+      "version": "1.4",
+      "raw_hex": "255044462d312e34",
+      "eol": {
+        "offset": 8,
+        "length": 1,
+        "buffer_id": "file"
+      }
+    },
+    "binary_comment": null,
+    "preamble": null,
+    "effective_version": "1.4",
+    "effective_major": 1,
+    "effective_minor": 4,
+    "header_major": 1,
+    "header_minor": 4,
+    "reader_offset_base": null,
+    "xref_recovered": false,
+    "trailing_data": null,
+    "revision_count": 1,
+    "object_count": 40,
+    "compressed_object_count": 0,
+    "encrypted": false,
+    "name": "Order Invoice has been successfully appr_1795800246584.pdf",
+    "name_display": "Order Invoice has been successfully appr_1795800246584.pdf",
+    "name_filesystem_bytes_hex": "4f7264657220496e766f69636520686173206265656e207375636365737366756c6c7920617070725f313739353830303234363538342e706466"
+  },
+  "document_info": {
+    "status": "resolved",
+    "reference": {
+      "kind": "indirect_ref",
+      "object_number": 1,
+      "generation": 0,
+      "source": {
+        "offset": 43043,
+        "length": 5,
+        "buffer_id": "file"
+      },
+      "raw_hex": "3120302052"
+    },
+    "object": {
+      "id": {
+        "object_number": 1,
+        "generation": 0
+      },
+      "physical_offset": 9,
+      "container_offset": null,
+      "member_index": null
+    },
+    "dictionary": {
+      "kind": "dictionary",
+      "entries": [
+        {
+          "raw_name": {
+            "offset": 20,
+            "length": 6,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f5469746c65",
+          "decoded_name": "Title",
+          "decoded_name_hex": "5469746c65",
+          "decoded_name_display": "Title",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 16,
+              "hex": "feff0049006e0076006f006900630065"
+            },
+            "source": {
+              "offset": 27,
+              "length": 18,
+              "buffer_id": "file"
+            },
+            "byte_display": "\u00fe\u00ff\\u0000I\\u0000n\\u0000v\\u0000o\\u0000i\\u0000c\\u0000e",
+            "raw_hex": "28feff0049006e0076006f00690063006529"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 46,
+            "length": 8,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f43726561746f72",
+          "decoded_name": "Creator",
+          "decoded_name_hex": "43726561746f72",
+          "decoded_name_display": "Creator",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 38,
+              "hex": "feff0077006b00680074006d006c0074006f00700064006600200030002e00310032002e0036"
+            },
+            "source": {
+              "offset": 55,
+              "length": 40,
+              "buffer_id": "file"
+            },
+            "byte_display": "\u00fe\u00ff\\u0000w\\u0000k\\u0000h\\u0000t\\u0000m\\u0000l\\u0000t\\u0000o\\u0000p\\u0000d\\u0000f\\u0000 \\u00000\\u0000.\\u00001\\u00002\\u0000.\\u00006",
+            "raw_hex": "28feff0077006b00680074006d006c0074006f00700064006600200030002e00310032002e003629"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 96,
+            "length": 9,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f50726f6475636572",
+          "decoded_name": "Producer",
+          "decoded_name_hex": "50726f6475636572",
+          "decoded_name_display": "Producer",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 18,
+              "hex": "feff0051007400200034002e0038002e0037"
+            },
+            "source": {
+              "offset": 106,
+              "length": 20,
+              "buffer_id": "file"
+            },
+            "byte_display": "\u00fe\u00ff\\u0000Q\\u0000t\\u0000 \\u00004\\u0000.\\u00008\\u0000.\\u00007",
+            "raw_hex": "28feff0051007400200034002e0038002e003729"
+          }
+        },
+        {
+          "raw_name": {
+            "offset": 127,
+            "length": 13,
+            "buffer_id": "file"
+          },
+          "raw_name_hex": "2f4372656174696f6e44617465",
+          "decoded_name": "CreationDate",
+          "decoded_name_hex": "4372656174696f6e44617465",
+          "decoded_name_display": "CreationDate",
+          "value": {
+            "kind": "literal_string",
+            "decoded_bytes": {
+              "length": 23,
+              "hex": "443a32303236313132383031323430362b303827303027"
+            },
+            "source": {
+              "offset": 141,
+              "length": 25,
+              "buffer_id": "file"
+            },
+            "byte_display": "D:20261128012406+08'00'",
+            "raw_hex": "28443a32303236313132383031323430362b30382730302729"
+          }
+        }
+      ],
+      "source": {
+        "offset": 17,
+        "length": 152,
+        "buffer_id": "file"
+      }
+    },
+    "text_fields": {
+      "Title": {
+        "status": "decoded",
+        "encoding": "UTF-16BE",
+        "text": "Invoice",
+        "display": "Invoice"
+      },
+      "Creator": {
+        "status": "decoded",
+        "encoding": "UTF-16BE",
+        "text": "wkhtmltopdf 0.12.6",
+        "display": "wkhtmltopdf 0.12.6"
+      },
+      "Producer": {
+        "status": "decoded",
+        "encoding": "UTF-16BE",
+        "text": "Qt 4.8.7",
+        "display": "Qt 4.8.7"
+      }
+    },
+    "date_fields": {
+      "CreationDate": {
+        "status": "parsed",
+        "text": "D:20261128012406+08'00'",
+        "components": {
+          "year": 2026,
+          "month": 11,
+          "day": 28,
+          "hour": 1,
+          "minute": 24,
+          "second": 6
+        },
+        "timezone": "+08'00'"
+      }
+    },
+    "parameter_status": {
+      "Title": "present",
+      "Author": "absent",
+      "Subject": "absent",
+      "Keywords": "absent",
+      "Creator": "present",
+      "Producer": "present",
+      "CreationDate": "present",
+      "ModDate": "absent",
+      "Trapped": "absent"
+    },
+    "resolved_parameters": {}
+  },
+  "catalog": {
+    "status": "resolved",
+    "reference": {
+      "kind": "indirect_ref",
+      "object_number": 26,
+      "generation": 0,
+      "source": {
+        "offset": 43055,
+        "length": 6,
+        "buffer_id": "file"
+      },
+      "raw_hex": "323620302052"
+    },
+    "object": {
+      "id": {
+        "object_number": 26,
+        "generation": 0
+      },
+      "physical_offset": 17120,
+      "container_offset": null,
+      "member_index": null
+    },
+    "parameters": {
+      "Type": {
+        "kind": "name",
+        "value": "Catalog",
+        "display": "Catalog",
+        "decoded_bytes": {
+          "length": 7,
+          "hex": "436174616c6f67"
+        },
+        "source": {
+          "offset": 17138,
+          "length": 8,
+          "buffer_id": "file"
+        },
+        "raw_hex": "2f436174616c6f67"
+      },
+      "Version": null,
+      "Extensions": null,
+      "Lang": null,
+      "Pages": {
+        "kind": "indirect_ref",
+        "object_number": 2,
+        "generation": 0,
+        "source": {
+          "offset": 17154,
+          "length": 5,
+          "buffer_id": "file"
+        },
+        "raw_hex": "3220302052"
+      },
+      "Metadata": null,
+      "PageLayout": null,
+      "PageMode": {
+        "kind": "name",
+        "value": "UseOutlines",
+        "display": "UseOutlines",
+        "decoded_bytes": {
+          "length": 11,
+          "hex": "5573654f75746c696e6573"
+        },
+        "source": {
+          "offset": 17187,
+          "length": 12,
+          "buffer_id": "file"
+        },
+        "raw_hex": "2f5573654f75746c696e6573"
+      },
+      "MarkInfo": null,
+      "NeedsRendering": null
+    },
+    "language": null
+  },
+  "pages": {
+    "root_reference": {
+      "kind": "indirect_ref",
+      "object_number": 2,
+      "generation": 0,
+      "source": {
+        "offset": 17154,
+        "length": 5,
+        "buffer_id": "file"
+      },
+      "raw_hex": "3220302052"
+    },
+    "root_object": {
+      "id": {
+        "object_number": 2,
+        "generation": 0
+      },
+      "physical_offset": 42089,
+      "container_offset": null,
+      "member_index": null
+    },
+    "root_status": "resolved",
+    "declared_count_value": {
+      "kind": "integer",
+      "value": 1,
+      "fits_int64": true,
+      "source": {
+        "offset": 42137,
+        "length": 1,
+        "buffer_id": "file"
+      },
+      "raw_hex": "31"
+    },
+    "declared_count": 1,
+    "count_status": "direct",
+    "parsed_page_object_count": 1,
+    "count_policy": "Declared root Count and number of parsed active page dictionary views; not a validated reachable page count."
+  },
+  "xmp": {
+    "status": "absent",
+    "reference": null,
+    "object": null,
+    "dictionary": null,
+    "stream": null,
+    "encoding": null,
+    "xml_text": null
+  },
+  "document_id": null,
+  "encryption_reference": null,
+  "revision_count": 1,
+  "revision_summary": [
+    {
+      "revision_id": 0,
+      "kind": "classic",
+      "xref_offset": 42187,
+      "physical_revision": {
+        "offset": 0,
+        "length": 43087,
+        "buffer_id": "file"
+      },
+      "tail": {
+        "startxref_keyword": {
+          "offset": 43065,
+          "length": 9,
+          "buffer_id": "file"
+        },
+        "offset_token": {
+          "offset": 43075,
+          "length": 5,
+          "buffer_id": "file"
+        },
+        "xref_offset": 42187,
+        "resolved_xref_offset": 42187,
+        "eof_marker": {
+          "offset": 43081,
+          "length": 5,
+          "buffer_id": "file"
+        },
+        "eof_raw_hex": "2525454f46",
+        "final_eol": {
+          "offset": 43086,
+          "length": 1,
+          "buffer_id": "file"
+        },
+        "end": 43087
+      }
+    }
+  ],
+  "security_summary": {
+    "active_indicator_count": 0,
+    "historical_indicator_count": 0,
+    "signature_dictionary_count": 0,
+    "embedded_file_dictionary_count": 0
+  },
+  "decoded_buffers": [
+    {
+      "buffer_id": "stream:309:filter:0",
+      "kind": "filter_output",
+      "source": {
+        "offset": 463,
+        "length": 4166,
+        "buffer_id": "file"
+      },
+      "length": 798720,
+      "sha256": "a904bc1c03c4d8107bb13aaa306d2e2f438562762a73e9480ae2efbe347834b4",
+      "crc32": "47dd4812",
+      "prefix_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "buffer_id": "stream:4667:filter:0",
+      "kind": "filter_output",
+      "source": {
+        "offset": 4833,
+        "length": 8565,
+        "buffer_id": "file"
+      },
+      "length": 2396160,
+      "sha256": "e3b2d72170c04e0547fb9325c0acadcd09b3ec1c4daa2c54fd88b0b630a9a6ee",
+      "crc32": "1948e68a",
+      "prefix_hex": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "buffer_id": "stream:13436:filter:0",
+      "kind": "filter_output",
+      "source": {
+        "offset": 13578,
+        "length": 209,
+        "buffer_id": "file"
+      },
+      "length": 53276,
+      "sha256": "8a6dff1b25ef977f400c033d5b57d711eedeaa0995edc07e2877e44ea5eeb944",
+      "crc32": "ef458f6c",
+      "prefix_hex": "7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    {
+      "buffer_id": "stream:13825:filter:0",
+      "kind": "filter_output",
+      "source": {
+        "offset": 13993,
+        "length": 2146,
+        "buffer_id": "file"
+      },
+      "length": 1266006,
+      "sha256": "c43a2cb02cd07efb49d6f9ce357dba8b18c53b7a767c0bd5d58099e7a5f574bb",
+      "crc32": "9b12f2e0",
+      "prefix_hex": "000000d6cfc2d6cfc2d6cfc2d6cfc2d6cfc2d6cfc2d6cfc2d6cfc2d6cfc2d6cf"
+    },
+    {
+      "buffer_id": "stream:17569:filter:0",
+      "kind": "filter_output",
+      "source": {
+        "offset": 17627,
+        "length": 4158,
+        "buffer_id": "file"
+      },
+      "length": 53246,
+      "sha256": "e091fabab81e93df21d3b9eb976286c0817883ad945e0bd1f31beab0c9edeb28",
+      "crc32": "b5a65725",
+      "prefix_hex": "2f475361206773202f435370206373202f4353702043530a302e373530303030"
+    },
+    {
+      "buffer_id": "stream:22074:filter:0",
+      "kind": "filter_output",
+      "source": {
+        "offset": 22148,
+        "length": 8037,
+        "buffer_id": "file"
+      },
+      "length": 18492,
+      "sha256": "a4278dd467f9fa9575c83664293464597ee71944fa512bdd4c38db9bce2069f3",
+      "crc32": "150efce3",
+      "prefix_hex": "0001000000080080000300004f532f3215755eb00000008c00000060676c7966"
+    },
+    {
+      "buffer_id": "stream:30653:decoded",
+      "kind": "unfiltered",
+      "source": {
+        "offset": 30687,
+        "length": 742,
+        "buffer_id": "file"
+      },
+      "length": 742,
+      "sha256": "ea9a547ef0ad16b0ddccba7eed4b1cd26f5a547ee0cfeec8ce5f954fc85ea8e6",
+      "crc32": "ad09df8e",
+      "prefix_hex": "2f434944496e6974202f50726f635365742066696e647265736f757263652062"
+    },
+    {
+      "buffer_id": "stream:31836:filter:0",
+      "kind": "filter_output",
+      "source": {
+        "offset": 31910,
+        "length": 8687,
+        "buffer_id": "file"
+      },
+      "length": 18884,
+      "sha256": "07775a9674fb3755feacd0e35aa911592400fefba95b96201f99e180ab6a0c41",
+      "crc32": "8630cf84",
+      "prefix_hex": "0001000000080080000300004f532f32144a5d840000008c00000060676c7966"
+    },
+    {
+      "buffer_id": "stream:41100:decoded",
+      "kind": "unfiltered",
+      "source": {
+        "offset": 41134,
+        "length": 798,
+        "buffer_id": "file"
+      },
+      "length": 798,
+      "sha256": "759348d91c70309a8f1b490be62cbe03c29fd7547692cfa660575cdef70be2c6",
+      "crc32": "eee57867",
+      "prefix_hex": "2f434944496e6974202f50726f635365742066696e647265736f757263652062"
+    }
+  ],
+  "diagnostics": [],
+  "resource_limits": {
+    "file_bytes": 268435456,
+    "decoded_bytes_per_stage": 67108864,
+    "total_decoded_bytes": 268435456,
+    "xref_entries": 200000,
+    "value_nodes": 500000,
+    "nesting_depth": 64,
+    "revisions": 256,
+    "filters": 16,
+    "diagnostics": 10000
+  },
+  "json_policy": {
+    "encoding": "UTF-8, ASCII-escaped JSON",
+    "nonfinite_numbers": "null; lexical numeric source retained",
+    "control_characters": "escaped by JSON encoder; display fields escape controls and format characters",
+    "unpaired_surrogates": "escaped as literal text; original filesystem bytes retained",
+    "binary_data": "hex or base64",
+    "duplicate_pdf_keys": "ordered entries retained; last occurrence used for projections"
+  },
+  "limitations": [
+    "No password/decryption, CMS trust validation or extension MAC verification. AES envelope extraction is limited to attributable active streams; encrypted strings are not attributed.",
+    "Image codec envelopes only (JPEG prefix segments, JP2 top-level boxes); no image rendering, CCITT/JBIG2/JPX/DCT/Brotli decoding. No full DEFLATE tree/block walk.",
+    "Primary/shared hint arrays and outline generic hint header supported; other optional hint table formats, embedded font/CMap/ICC/XML/function bitstream interpretation, and external payload parsing are not implemented.",
+    "No repaired xref or heuristic orphan-object carving; unclassified gaps are reported. A validated target does not prove a tail candidate was outside an opaque stream.",
+    "Typed views are best-effort active-document projections; all parsed historical dictionaries remain raw typed trees. No exhaustive DOM/schema, content operator arity, reachability or profile validation.",
+    "Filtered inline images and unresolved color-space inline images stop content parsing; page content arrays are analyzed per stream, not as a combined stream.",
+    "Physical objects are cached by offset; changed indirect Length or filter parameters are rejected rather than silently reusing incompatible data. Historical filters with indirect parameters may remain undecoded.",
+    "Schema-designated text fields use PDFDocEncoding or strict BOM decoding; all other strings remain lexical bytes. No encrypted strings are interpreted as plaintext. Raw dictionary values retain source spans and duplicate entries; projection uses last occurrence.",
+    "Decoded payload bytes omitted by default; --include-streams stores base64. Limits are local policy, not PDF specification maxima.",
+    "Metadata mode is a report projection of the full parser, not a faster scan. XML is decoded as text only; no XML validation or XMP property normalization. XMP text is limited to MAX_TOKEN bytes; other encodings and encrypted data can be unavailable. Use full or compact for detailed security analysis and historical metadata."
+  ]
+}
