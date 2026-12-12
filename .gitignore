@@ -20,7 +20,6 @@ poetry.lock
 tests/*
 logs/*
 pdfs/*
-json/*
 config.py
 *.json
 *.pdf
